@@ -3,11 +3,11 @@ Welcome to the general-lib wiki!
 ### NPM:
 **Proxy**: 
  1. Linux :
-   Add:
-    npm -g config set proxy "http://<server>:<port>/"
-    npm -g config set https-proxy "https://<server>:<port>/"
-    npm -g config set registry "http://registry.npmjs.org/"
-   Clear:
+### Add:
+### npm -g config set proxy "http://<server>:<port>/"
+### npm -g config set https-proxy "https://<server>:<port>/"
+### npm -g config set registry "http://registry.npmjs.org/"
+## *Clear*:
     npm -g config delete proxy
     npm -g config delete https-proxy
     npm -g config delete registry
